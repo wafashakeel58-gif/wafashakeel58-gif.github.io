@@ -3,21 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>1Muhammad: Games</title>
+<title>1Muhammad Games: free mobile games for iPhone and Android</title>
+<meta name="description" content="Small, polished mobile games: Snow Hop and Claim Rush. Free on the App Store and Google Play.">
+<meta property="og:title" content="1Muhammad Games">
+<meta property="og:description" content="Free mobile games for iPhone and Android.">
+<meta property="og:image" content="https://wafashakeel58-gif.github.io/snowhop/share.jpg">
+<meta property="og:url" content="https://wafashakeel58-gif.github.io/">
+<link rel="icon" href="snowhop-icon.png">
 <style>
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;color:#1a2a3a;max-width:640px;margin:0 auto;padding:48px 18px;background:#fff}
-  h1{font-size:1.8rem;margin-bottom:.2rem}
-  a{color:#0b5fa5}
+@font-face{font-family:Lilita;src:url(snowhop/lilita.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#13233d;
+ background:linear-gradient(180deg,#1b2b52 0%,#2c4f8f 100%) fixed}
+main{max-width:520px;margin:0 auto;padding:36px 18px 28px}
+header{text-align:center;color:#fff}
+header h1{font-family:Lilita,system-ui,sans-serif;font-weight:400;font-size:40px;margin:0;letter-spacing:.5px}
+header p{margin:6px 0 26px;opacity:.9}
+.game{background:#fff;border-radius:22px;padding:16px;margin:0 0 16px;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.top{display:flex;gap:14px;align-items:center}
+.top img{width:76px;height:76px;border-radius:18px;flex:none}
+.top h2{font-family:Lilita,system-ui,sans-serif;font-weight:400;font-size:26px;margin:0}
+.top p{margin:3px 0 0;font-size:15px;line-height:1.4;color:#3b4a63}
+.links{display:flex;gap:10px;margin-top:14px}
+.links a{flex:1;text-align:center;padding:12px 8px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;background:#eef3fb;color:#13233d}
+.links a.main{background:#ffc23a}
+.small{font-size:12px;margin-top:10px;color:#6a7790;text-align:center}
+.small a{color:#6a7790}
+.soon{text-align:center;color:#fff;opacity:.85;font-size:15px;margin:22px 0}
+footer{text-align:center;color:#fff;font-size:14px;opacity:.9;margin-top:24px}
+footer a{color:#fff}
+footer h2{font-size:15px;margin:0 0 4px}
+footer p{margin:0}
 </style>
 </head>
 <body>
-<h1>1Muhammad</h1>
+<main>
+<header>
+<h1>1Muhammad Games</h1>
 <p>Small, polished mobile games for iPhone and Android.</p>
-<h2>Games</h2>
-<ul>
-<li><a href="https://wafashakeel58-gif.github.io/snowhop/">Snow Hop</a>: a one-thumb climbing game with 1,000 levels. <a href="https://apps.apple.com/app/id6837165879">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.muhammad1.snowhop">Google Play</a> · <a href="https://wafashakeel58-gif.github.io/snowhop-privacy/">Privacy Policy</a> · <a href="https://wafashakeel58-gif.github.io/snowhop-privacy/terms.html">Terms of Service</a></li>
-</ul>
+</header>
+
+<section class="game">
+ <div class="top"><img src="snowhop-icon.png" alt="Snow Hop icon">
+  <div><h2>Snow Hop</h2><p>A one-thumb climbing game. Bounce up an endless ice tower and chain floors for huge combos.</p></div></div>
+ <div class="links">
+  <a class="ios" href="https://apps.apple.com/app/id6837165879">App Store</a>
+  <a class="android" href="https://play.google.com/store/apps/details?id=com.muhammad1.snowhop">Google Play</a>
+ </div>
+ <div class="small"><a href="snowhop/">More about Snow Hop</a> · <a href="https://wafashakeel58-gif.github.io/snowhop-privacy/">Privacy</a> · <a href="https://wafashakeel58-gif.github.io/snowhop-privacy/terms.html">Terms</a></div>
+</section>
+
+<section class="game">
+ <div class="top"><img src="claimrush-icon.webp" alt="Claim Rush icon">
+  <div><h2>Claim Rush</h2><p>Draw lines, seal off land and outsmart enemies. Claim the field level by level!</p></div></div>
+ <div class="links">
+  <a class="android main" href="https://play.google.com/store/apps/details?id=com.muhammad1.claimrush">Google Play</a>
+ </div>
+ <div class="small">Android · <a href="https://wafashakeel58-gif.github.io/snowhop-privacy/claim-rush/">Privacy</a> · <a href="https://wafashakeel58-gif.github.io/claimrush-terms/">Terms</a></div>
+</section>
+
+<p class="soon">More games coming soon ✨</p>
+
+<footer>
 <h2>Contact</h2>
 <p><a href="mailto:wafashakeel58@gmail.com">wafashakeel58@gmail.com</a></p>
+</footer>
+</main>
+<script>
+// Highlight the visitor's own store.
+var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
+document.querySelectorAll(ios ? 'a.ios' : 'a.android').forEach(function (a) { a.classList.add('main'); });
+</script>
 </body>
 </html>
